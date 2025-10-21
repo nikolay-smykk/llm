@@ -1,0 +1,54 @@
+{
+  "name": "gptunnel-cli",
+  "version": "1.0.0",
+  "description": "CLI инструмент для работы с GPTunnel API - удобный интерфейс для генерации кода с GPT-5 Codex, ChatGPT и других AI сервисов",
+  "main": "lib/gptunnel-api.js",
+  "bin": {
+    "gptunnel": "./bin/gptunnel.js"
+  },
+  "scripts": {
+    "start": "node bin/gptunnel.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "install-global": "npm install -g .",
+    "uninstall-global": "npm uninstall -g gptunnel-cli"
+  },
+  "keywords": [
+    "ai", 
+    "gpt", 
+    "cli", 
+    "gptunnel", 
+    "openai", 
+    "chatgpt", 
+    "terminal", 
+    "command-line",
+    "artificial-intelligence",
+    "chatbot",
+    "image-generation"
+  ],
+  "author": "GPTunnel CLI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/gptunnel-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/gptunnel-cli/issues"
+  },
+  "homepage": "https://github.com/your-username/gptunnel-cli#readme",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "preferGlobal": true,
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "package.json"
+  ]
+}

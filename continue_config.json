@@ -1,0 +1,59 @@
+{
+  "models": [
+    {
+      "title": "GPTunnel GPT-5 Codex",
+      "provider": "openai",
+      "model": "gpt-5-codex",
+      "apiBase": "https://gptunnel.ru/v1",
+      "apiKey": "{{GPTUNNEL_API_KEY}}",
+      "contextLength": 128000,
+      "template": "chatml"
+    },
+    {
+      "title": "GPTunnel GPT-4",
+      "provider": "openai", 
+      "model": "gpt-4",
+      "apiBase": "https://gptunnel.ru/v1",
+      "apiKey": "{{GPTUNNEL_API_KEY}}",
+      "contextLength": 128000,
+      "template": "chatml"
+    },
+    {
+      "title": "GPTunnel GPT-4 Turbo",
+      "provider": "openai",
+      "model": "gpt-4-turbo", 
+      "apiBase": "https://gptunnel.ru/v1",
+      "apiKey": "{{GPTUNNEL_API_KEY}}",
+      "contextLength": 128000,
+      "template": "chatml"
+    },
+    {
+      "title": "GPTunnel GPT-3.5 Turbo",
+      "provider": "openai",
+      "model": "gpt-3.5-turbo",
+      "apiBase": "https://gptunnel.ru/v1", 
+      "apiKey": "{{GPTUNNEL_API_KEY}}",
+      "contextLength": 16000,
+      "template": "chatml"
+    }
+  ],
+  "customCommands": [
+    {
+      "name": "gptunnel-balance",
+      "description": "Проверить баланс GPTunnel аккаунта",
+      "prompt": "Проверь баланс моего GPTunnel аккаунта через API"
+    },
+    {
+      "name": "gptunnel-models", 
+      "description": "Получить список доступных моделей GPTunnel",
+      "prompt": "Получи список всех доступных моделей в GPTunnel API"
+    }
+  ],
+  "rules": [
+    "Используй GPTunnel API для всех запросов к AI моделям",
+    "При работе с кодом предпочитай модель gpt-5-codex для лучшего качества генерации",
+    "Для творческих задач используй gpt-4 с повышенной температурой",
+    "Всегда проверяй баланс перед длительными сессиями работы"
+  ],
+  "allowAnonymousTelemetry": false
+}
